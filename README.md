@@ -1,3 +1,3 @@
-# krillion-answers
-Krillion answers for a project a friend is working on
-Code not by me
+# krillion-game
+
+contains a vibecoded krillion game made by my friend
